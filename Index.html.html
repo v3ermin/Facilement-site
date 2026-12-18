@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Des outils gratuits pour mieux gérer son budget, comparer les prix et suivre ses dépenses.">
+<title>Facilement — Des outils pour mieux gérer son quotidien</title>
+<style>
+:root{--navy:#14243a;--blue:#245b86;--orange:#ff9d42;--cream:#f6f7f9;--ink:#172333;--muted:#657386;--line:#e4e9ef;--green:#167c58}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+header{background:var(--navy);color:white;padding:17px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;top:0;z-index:5}
+.logo{font-size:23px;font-weight:800;letter-spacing:.5px}.logo span{color:var(--orange)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:14px}
+.hero{background:linear-gradient(120deg,#14243a,#245b86);color:white;padding:68px 7% 72px}
+.hero-inner{max-width:1050px;margin:auto}.eyebrow{color:#ffd2a5;text-transform:uppercase;letter-spacing:1.8px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;max-width:720px;margin:12px 0 18px}
+.hero p{font-size:18px;color:#e3eaf1;max-width:650px}
+.btn{display:inline-block;background:var(--orange);color:#18283a;padding:12px 18px;border-radius:9px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+.wrap{max-width:1050px;margin:auto;padding:45px 6%}.section-title{font-size:29px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}
+.card{border:1px solid var(--line);border-radius:15px;padding:21px;background:white;box-shadow:0 5px 18px #17233308}
+.card .emoji{font-size:27px}.card h3{margin:8px 0 5px}.card p{color:var(--muted);font-size:14px;margin:0 0 14px}
+.tool{background:var(--cream);border-radius:17px;padding:23px;margin-top:18px}
+label{display:block;font-weight:bold;font-size:14px;margin:12px 0 5px}
+input{width:100%;padding:12px;border:1px solid #ccd5df;border-radius:8px;font:inherit;background:white}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.result{background:white;border:1px solid var(--line);padding:16px;border-radius:10px;margin-top:15px}
+.big{font-size:28px;font-weight:800;color:var(--green)}
+.note{font-size:12px;color:var(--muted)}
+.product{display:flex;flex-direction:column;gap:9px}
+.price{font-weight:bold;font-size:20px;color:var(--blue)}
+footer{background:var(--navy);color:#dce4ed;padding:30px 6%;font-size:13px}
+footer a{color:#ffd2a5}
+.pill{display:inline-block;background:#e8f4ef;color:#176747;padding:4px 9px;border-radius:30px;font-size:12px;font-weight:bold}
+@media(max-width:600px){header{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{padding:48px 6%}.wrap{padding:35px 5%}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">FACILE<span>MENT</span></div>
+ <nav><a href="#outils">Outils gratuits</a><a href="#guides">Guides</a><a href="#apropos">À propos</a></nav>
+</header>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">Des outils simples, sans prise de tête</div>
+  <h1>Ton quotidien, un peu plus facile.</h1>
+  <p>Calcule ton budget, compare tes dépenses et garde le contrôle sur ton argent grâce à des outils gratuits et faciles à utiliser.</p>
+  <a class="btn" href="#outils">Découvrir les outils gratuits</a>
+ </div>
+</section>
+<main>
+<section class="wrap" id="outils">
+ <h2 class="section-title">Les outils gratuits</h2>
+ <p class="sub">Fais tes calculs directement ici. Tes chiffres ne sont envoyés nulle part.</p>
+ <div class="grid">
+  <article class="card"><div class="emoji">💶</div><h3>Mon budget mensuel</h3><p>Estime ce qu'il te reste après tes dépenses.</p><a class="btn" href="#budget">Utiliser le calculateur</a></article>
+  <article class="card"><div class="emoji">🛒</div><h3>Comparer deux prix</h3><p>Compare deux offres et vois laquelle coûte le moins cher.</p><a class="btn" href="#comparateur">Comparer</a></article>
+  <article class="card"><div class="emoji">🚗</div><h3>Budget voiture</h3><p>Estime le coût mensuel de ton véhicule.</p><a class="btn" href="#voiture">Calculer</a></article>
+ </div>
+</section>
+<section class="wrap" id="budget">
+ <h2 class="section-title">💶 Calculateur de budget</h2><p class="sub">Renseigne tes revenus et tes dépenses mensuelles.</p>
+ <div class="tool">
+  <div class="row">
+   <div><label for="income">Revenus mensuels (€)</label><input id="income" type="number" min="0" step="0.01" placeholder="Ex. 1500"></div>
+   <div><label for="housing">Logement (€)</label><input id="housing" type="number" min="0" step="0.01" placeholder="Ex. 450"></div>
+   <div><label for="bills">Factures (€)</label><input id="bills" type="number" min="0" step="0.01" placeholder="Ex. 120"></div>
+   <div><label for="food">Courses (€)</label><input id="food" type="number" min="0" step="0.01" placeholder="Ex. 200"></div>
+   <div><label for="transport">Transport (€)</label><input id="transport" type="number" min="0" step="0.01" placeholder="Ex. 100"></div>
+   <div><label for="other">Autres dépenses (€)</label><input id="other" type="number" min="0" step="0.01" placeholder="Ex. 80"></div>
+  </div>
+  <button class="btn" onclick="budget()">Calculer mon budget</button>
+  <div class="result" id="budgetResult" aria-live="polite">Ton résultat apparaîtra ici.</div>
+ </div>
+</section>
+<section class="wrap" id="comparateur">
+ <h2 class="section-title">🛒 Comparateur de prix</h2><p class="sub">Compare deux formats ou deux offres.</p>
+ <div class="tool"><div class="row">
+  <div><label for="nameA">Nom du produit A</label><input id="nameA" placeholder="Ex. Paquet 500 g"></div>
+  <div><label for="priceA">Prix A (€)</label><input id="priceA" type="number" min="0" step=".01" placeholder="3.50"></div>
+  <div><label for="nameB">Nom du produit B</label><input id="nameB" placeholder="Ex. Paquet 750 g"></div>
+  <div><label for="priceB">Prix B (€)</label><input id="priceB" type="number" min="0" step=".01" placeholder="4.20"></div>
+ </div><button class="btn" onclick="compare()">Comparer les prix</button><div class="result" id="compareResult" aria-live="polite">Le résultat apparaîtra ici.</div></div>
+</section>
+<section class="wrap" id="voiture">
+ <h2 class="section-title">🚗 Calculateur de budget voiture</h2><p class="sub">Une estimation simple des dépenses mensuelles liées à ta voiture.</p>
+ <div class="tool"><div class="row">
+  <div><label for="fuel">Carburant mensuel (€)</label><input id="fuel" type="number" min="0" step=".01" placeholder="150"></div>
+  <div><label for="insurance">Assurance mensuelle (€)</label><input id="insurance" type="number" min="0" step=".01" placeholder="70"></div>
+  <div><label for="maintenance">Entretien moyen mensuel (€)</label><input id="maintenance" type="number" min="0" step=".01" placeholder="40"></div>
+  <div><label for="parking">Parking et péages (€)</label><input id="parking" type="number" min="0" step=".01" placeholder="20"></div>
+ </div><button class="btn" onclick="car()">Calculer mon coût</button><div class="result" id="carResult" aria-live="polite">Le résultat apparaîtra ici.</div></div>
+</section>
+<section class="wrap" id="guides">
+ <h2 class="section-title">Les guides pratiques</h2><p class="sub">Des ressources à préparer et à enrichir avant leur mise en vente.</p>
+ <div class="grid">
+  <article class="card product"><span class="pill">En préparation</span><h3>Le guide du budget mensuel</h3><p>Une méthode simple pour organiser ses revenus, ses dépenses et ses objectifs.</p><div class="price">Prix à définir</div></article>
+  <article class="card product"><span class="pill">En préparation</span><h3>Le carnet des dépenses auto</h3><p>Un support pour suivre carburant, assurance, entretien et réparations.</p><div class="price">Prix à définir</div></article>
+  <article class="card product"><span class="pill">En préparation</span><h3>La checklist des achats malins</h3><p>Une liste pratique pour comparer les offres et éviter les achats impulsifs.</p><div class="price">Prix à définir</div></article>
+ </div>
+ <p class="note">Les guides ne sont pas encore proposés à la vente. Aucun paiement n'est activé sur cette maquette.</p>
+</section>
+<section class="wrap" id="apropos">
+ <h2 class="section-title">Pourquoi Facilement ?</h2>
+ <p class="sub">Notre idée est simple : rendre les petits calculs et l'organisation du quotidien plus accessibles. Les outils sont gratuits, rapides et pensés pour le téléphone.</p>
+ <div class="card"><strong>Confidentialité :</strong> les calculs sont effectués dans ton navigateur. Cette maquette ne collecte pas et n'enregistre pas tes informations.</div>
+</section>
+</main>
+<footer>
+ <strong>FACILEMENT</strong><p>Des outils pratiques pour le quotidien.</p>
+ <p>Prototype de démonstration — les résultats sont des estimations et ne remplacent pas un conseil professionnel.</p>
+ <p>Avant toute commercialisation : ajouter les mentions légales, les conditions de vente, la politique de confidentialité et les informations sur l'éditeur.</p>
+</footer>
+<script>
+const val=id=>Math.max(0,Number(document.getElementById(id).value)||0);
+const euro=n=>n.toLocaleString('fr-FR',{style:'currency',currency:'EUR'});
+function budget(){let inc=val('income'), exp=['housing','bills','food','transport','other'].reduce((s,id)=>s+val(id),0), left=inc-exp;document.getElementById('budgetResult').innerHTML=`<div class="note">Dépenses renseignées : ${euro(exp)}</div><div class="big">${euro(left)}</div><strong>${left>=0?'Reste estimé en fin de mois':'Dépenses supérieures aux revenus'}</strong>`}
+function compare(){let a=val('priceA'),b=val('priceB'),na=document.getElementById('nameA').value||'Produit A',nb=document.getElementById('nameB').value||'Produit B';let msg=a===b?'Les deux prix sont identiques.':`${a<b?na:nb} est moins cher de ${euro(Math.abs(a-b))}.`;document.getElementById('compareResult').innerHTML=`<strong>${msg}</strong><div class="note">Compare aussi les quantités, la qualité et les frais éventuels avant de choisir.</div>`}
+function car(){let total=['fuel','insurance','maintenance','parking'].reduce((s,id)=>s+val(id),0);document.getElementById('carResult').innerHTML=`<div class="big">${euro(total)} / mois</div><strong>Soit environ ${euro(total*12)} par an.</strong><div class="note">Estimation basée uniquement sur les montants saisis. Pense aussi aux réparations imprévues et à la dépréciation.</div>`}
+</script>
+</body></html>
